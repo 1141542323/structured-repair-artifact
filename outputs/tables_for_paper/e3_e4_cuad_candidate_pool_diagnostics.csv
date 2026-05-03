@@ -1,0 +1,3 @@
+task,candidate_pool,candidate_construction,field_candidate_recall,record_candidate_recall,avg_candidate_size_per_field,oracle_upper_bound_accuracy,bm25_top1_accuracy,num_examples
+CUAD public segment retrieval,no_oracle_lexical,prompt-only lexical segment BM25 top-k,0.6027777777777777,0.10555555555555556,6.0,0.10555555555555556,0.0,180
+CUAD public segment retrieval,oracle,gold+neighbors metadata,1.0,1.0,5.026388888888889,1.0,0.0,180

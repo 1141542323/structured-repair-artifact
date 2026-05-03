@@ -1,0 +1,143 @@
+experiment:
+  seed: 7
+  selector_type: hybrid
+  num_layers: 3
+  decode_steps: 2
+  run_baseline_prefill: true
+  run_baseline_generate: true
+  max_new_tokens: 256
+  temperature: 0.0
+  do_sample: false
+  print_json: false
+  save_records: true
+
+model:
+  model_name_or_path: "/path/to/model/Qwen3-32B"
+  tokenizer_name_or_path: null
+  trust_remote_code: true
+  dtype: auto
+  device: auto
+  padding_side: left
+  embedding_source: input_embeddings
+  hidden_state_layer: -1
+
+data:
+  requests_path: "data/benchmark/gsm8k_online_requests.jsonl"
+  history_window: 64
+  min_reference_score: 0.10
+  lexical_weight: 0.35
+  prefix_weight: 0.30
+  length_weight: 0.10
+  semantic_weight: 0.25
+  use_semantic_prompt_embedding: true
+  top_k: 1
+  query_prefix_len: 1
+  max_requests: null
+
+matcher:
+  exact:
+    min_span_len: 2
+    max_ref_candidates_per_token: 32
+    enforce_non_overlap: true
+    allow_single_token_match: false
+    locality_bias: 0.01
+    remove_contained_spans: true
+  semantic:
+    use_rope: true
+    rope_base: 10000.0
+    use_lsh: true
+    num_hash_planes: 12
+    lsh_seed: 42
+    top_k: 3
+    fallback_to_global: true
+    fallback_top_k_global: 8
+    min_score: 0.20
+    exact_token_bonus: 0.05
+    locality_bias: 0.005
+    skip_query_prefix: false
+    query_prefix_len: 0
+  alignment:
+    preserve_query_prefix: true
+    query_prefix_len: 1
+    prefer_exact: true
+    allow_ref_reuse: false
+    monotonic_bias: 0.05
+    locality_bias: 0.01
+    min_semantic_score: 0.55
+    max_ref_distance: null
+    unmatched_score: -1.0
+
+selector:
+  cacheblend:
+    preserve_query_prefix: true
+    query_prefix_len: 1
+    always_recompute_unmatched: true
+    recompute_low_semantic: true
+    semantic_score_threshold: 0.70
+    expand_left: 1
+    expand_right: 1
+    use_prev_layer_mask: true
+    prev_layer_expand_radius: 1
+    recompute_short_exact_segments: false
+    short_exact_segment_len: 2
+    max_recompute_ratio: null
+  kvshare:
+    preserve_query_prefix: true
+    query_prefix_len: 1
+    attention_weight: 0.55
+    value_deviation_weight: 0.45
+    mismatch_bonus: 1.0
+    low_semantic_bonus: 0.4
+    low_semantic_threshold: 0.70
+    normalize_attention: true
+    normalize_value_deviation: true
+    selection_mode: topk
+    score_threshold: 0.60
+    top_k: 4
+    budget_ratio: 0.30
+    always_include_unmatched: true
+  hybrid:
+    combine_mode: weighted_sum
+    cacheblend_weight: 0.55
+    kvshare_weight: 0.45
+    selection_mode: topk
+    score_threshold: 0.75
+    top_k: 4
+    budget_ratio: 0.30
+    always_include_unmatched: true
+
+runtime:
+  fuser:
+    fill_value: 0.0
+    force_unmatched_recompute: true
+    validate_shapes: true
+  scheduler:
+    update_prev_layer_mask: true
+  decode:
+    preserve_query_prefix: true
+    query_prefix_len: 1
+    attention_drift_weight: 0.55
+    value_drift_weight: 0.45
+    prev_decode_bonus: 0.20
+    mismatch_bonus: 1.0
+    low_confidence_bonus: 0.30
+    low_confidence_threshold: 0.70
+    normalize_attention_drift: true
+    normalize_value_drift: true
+    selection_mode: topk
+    score_threshold: 0.60
+    top_k: 3
+    budget_ratio: 0.25
+    always_include_unmatched: true
+    always_include_last_token: true
+    ema_alpha: 0.70
+
+backend:
+  factory: null
+  kwargs: {}
+
+output:
+  output_dir: outputs/gsm8k_online_sem_delta
+  records_jsonl: records.jsonl
+  records_csv: records.csv
+  summary_json: summary.json

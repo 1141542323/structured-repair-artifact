@@ -1,0 +1,3 @@
+model_label,model_family,workload,method,accuracy,avg_posthoc_latency_ms,median_posthoc_latency_ms,p95_posthoc_latency_ms,num_examples,notes
+Qwen3-8B,Qwen3,CUAD bounded diagnostic,Selective+SchemaNormalizer,0.011111111111111112,0.015591705838839212,0.014806166291236877,0.024879351258277893,180,schema-only finite-state normalizer
+Qwen3-8B,Qwen3,CUAD bounded diagnostic,Selective+SelfRepairFullSecondPass,0.044444444444444446,470.0001227669418,473.8571410998702,528.9560407400131,180,full same-service second pass

@@ -1,0 +1,21 @@
+id,experiment,status,sample_size_or_scope,primary_artifact
+E1,Rule baseline,done,"180 rows each for strong, benign, CUAD; model-independent offline rule baselines",tables/e1_e2_main_comparison_table.csv
+E2,BM25 lexical reranker,done,"180 rows each for strong, benign, CUAD",tables/e1_e2_rule_bm25_results.csv
+E3,CUAD no-oracle candidate pool,done,180 CUAD target rows; prompt-only lexical BM25 top-k pool,tables/e3_e4_cuad_candidate_pool_diagnostics.csv
+E4,CUAD oracle upper bound and recall,done,180 CUAD target rows; oracle vs no-oracle recall and upper bound,tables/e3_e4_cuad_candidate_pool_diagnostics.csv
+E5,Selective-induced regression causal split,done,44 repair summary rows; 7920 per-example rows across Qwen3/Llama and strong/benign/CUAD,tables/e5_causal_split_summary.csv
+E6,Runtime reuse accounting,done,12 model-workload rows; 4320 per-example rows; TTFT/reuse scatter figure,tables/runtime_accounting_summary.csv
+E7,Cross-schema transfer,done,Qwen3-14B Step10 controlled transfer; route_control dev schema and unseen clinical/ops schemas,tables/qwen3_14b_e7_cross_schema_transfer.csv
+E8,Unseen pair relation,done,Qwen3-14B Step10 controlled pair-relation generalization,tables/qwen3_14b_e8_unseen_pair_relation.csv
+E9,Prompt template robustness,done,Qwen3-14B Step10 controlled template variants,tables/qwen3_14b_e9_prompt_template_robustness.csv
+E12,Parser success rate,done,Strong/benign parser tables plus CUAD parser tables for Llama and Qwen3-8B; Qwen3-14B benign boundary included,tables/e12_parser_success_by_model.csv
+E13,Failure-mode routing,done,Adaptive routing tables for strong/benign and CUAD variants,tables/e13_adaptive_routing_results.csv
+E14,Local repair plus schema normalizer,done,Finite-state schema normalizer tables for strong/benign/CUAD/14B benign boundary,tables/e14_schema_normalizer_results.csv
+E15,Latency-controlled schema repair,done,Schema-only repair latency compared with full SelfRepair second pass,tables/e15_latency_controlled_schema_repair.csv
+Task1.1,Qwen3-14B full suite,done,"Strong full200, benign full200, CUAD bounded diagnostic, 180 target rows each; Rule/BM25 reuse model-independent E1/E2 rows",summaries/qwen3_14b_core_summary.md
+Task1.2,Llama-3.1-8B CUAD diagnostic,done,"CUAD bounded diagnostic, 180 target rows, E12-E15 included",summaries/llama8b_cuad_e12_e15_summary.md
+Task1.3,Qwen3-8B CUAD diagnostic,done,"CUAD bounded diagnostic, 180 target rows, E12-E15 included",summaries/qwen3_8b_cuad_e12_e15_summary.md
+Task2.1,Qwen3-14B controlled transfer E7-E9,done,"360 controlled prompts, raw plus Simple/Delta replay",summaries/task21_qwen3_14b_e7_e9_summary.md
+Task2.2,Qwen3-14B benign boundary,done,"180 benign target rows; parser, normalizer, adaptive router",summaries/task22_qwen3_14b_benign_boundary_summary.md
+Task3.1,Qwen2-7B engineering unblock,blocked,Checkpoint shard/index mismatch remains; optional appendix only,
+Task3.2,Llama 70B or similar,not_run_optional,Compute/model-download heavy; not required for current main matrix,

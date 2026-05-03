@@ -1,0 +1,90 @@
+# SPDX-License-Identifier: Apache-2.0
+
+# Configuration for reuse executor
+# This file defines settings for the KV reuse execution pipeline
+
+# Reuse thresholds
+reuse:
+  # Minimum confidence score for reuse plan execution
+  min_confidence: 0.7
+
+  # Maximum number of tokens to recompute in a single request
+  max_recompute_tokens: 512
+
+  # Whether to enable exact match reuse
+  enable_exact_match: true
+
+  # Whether to enable semantic match reuse
+  enable_semantic_match: true
+
+# KV gathering settings
+kv_gather:
+  # Batch size for gathering operations
+  batch_size: 64
+
+  # Whether to enable position remapping
+  enable_remapping: true
+
+  # Memory limit for gathered KV (MB)
+  memory_limit_mb: 1024
+
+# Recomputation settings
+recompute:
+  # Model for recomputation (if different from main model)
+  model_name: null
+
+  # Batch size for recomputation
+  batch_size: 32
+
+  # Whether to use hidden states from prompt for context-aware recomputation
+  use_hidden_states: true
+
+  # Maximum sequence length for recomputation
+  max_seq_len: 2048
+
+# Fusion settings
+fusion:
+  # Fusion strategy: "concat", "weighted", "attention"
+  strategy: "concat"
+
+  # Whether to normalize fused embeddings
+  normalize: true
+
+  # Fusion temperature for weighted strategy
+  temperature: 1.0
+
+# Caching settings
+cache:
+  # Cache backend: "memory", "disk", "redis"
+  backend: "memory"
+
+  # Cache TTL in seconds
+  ttl_seconds: 3600
+
+  # Maximum cache size (MB)
+  max_size_mb: 2048
+
+# Debug settings
+debug:
+  # Enable debug logging
+  enable_logging: false
+
+  # Log level: "DEBUG", "INFO", "WARNING", "ERROR"
+  log_level: "INFO"
+
+  # Whether to save intermediate results
+  save_intermediates: false
+
+  # Output directory for debug artifacts
+  debug_output_dir: "debug_outputs"
+
+# Performance monitoring
+monitoring:
+  # Enable performance metrics collection
+  enable_metrics: true
+
+  # Metrics collection interval (seconds)
+  metrics_interval: 60
+
+  # Whether to profile execution time
+  profile_execution: false

@@ -1,0 +1,7 @@
+workload,method,source_method,family,accuracy,num_examples,repaired,broken,fallback,notes
+benign_full200,BM25,Selective,lexical,0.5555555555555556,180,2,80,0,BM25
+benign_full200,Rule,Selective,rule,1.0,180,2,0,0,best_of_rule_variants:RuleLastOccurrence
+strong_trap_full200,BM25,Selective,lexical,0.3333333333333333,180,30,32,0,BM25
+strong_trap_full200,Rule,Selective,rule,0.5555555555555556,180,38,0,0,best_of_rule_variants:RuleFinalSummaryPriority
+cuad_public_segment_retrieval,BM25,Selective,lexical,0.0,180,0,2,0,BM25
+cuad_public_segment_retrieval,Rule,Selective,rule,1.0,180,178,0,0,best_of_rule_variants:RuleFinalSummaryPriority

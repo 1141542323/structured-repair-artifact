@@ -1,0 +1,2 @@
+model_label,model_family,workload,selective_accuracy,labelled_parseable_rate,schema_compliance_rate,avg_labelled_field_coverage,normalizer_parseable_rate,avg_normalizer_field_coverage,normalizer_correct_rate,num_examples
+Qwen3-8B,Qwen3,CUAD bounded diagnostic,0.011111111111111112,0.16111111111111112,0.16111111111111112,0.16111111111111112,0.16111111111111112,0.16111111111111112,0.011111111111111112,180

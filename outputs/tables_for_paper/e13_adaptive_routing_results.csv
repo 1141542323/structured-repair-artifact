@@ -1,0 +1,13 @@
+model_label,model_family,workload,method,accuracy,repaired,broken,fallback_to_selfrepair,local_or_normalizer_branch,avg_posthoc_latency_ms,num_examples
+Meta-Llama-3.1-8B-Instruct,Llama,benign_full200,AdaptiveDeltaOrSelfRepair,1.0,160,0,160,20,719.0645713773039,180
+Meta-Llama-3.1-8B-Instruct,Llama,benign_full200,AdaptiveSchemaNormalizerOrSelfRepair,1.0,160,0,1,179,4.591409003155099,180
+Meta-Llama-3.1-8B-Instruct,Llama,strong_trap_full200,AdaptiveDeltaOrSelfRepair,0.8166666666666667,105,0,62,118,243.42510293548307,180
+Meta-Llama-3.1-8B-Instruct,Llama,strong_trap_full200,AdaptiveSchemaNormalizerOrSelfRepair,0.2833333333333333,9,0,2,178,9.239896345469687,180
+Qwen3-32B,Qwen3,benign_full200,AdaptiveDeltaOrSelfRepair,0.9944444444444445,1,0,1,179,52.637382151765955,180
+Qwen3-32B,Qwen3,benign_full200,AdaptiveSchemaNormalizerOrSelfRepair,1.0,2,0,1,179,8.655474955836931,180
+Qwen3-32B,Qwen3,strong_trap_full200,AdaptiveDeltaOrSelfRepair,0.8388888888888889,89,0,102,78,1148.650274808622,180
+Qwen3-32B,Qwen3,strong_trap_full200,AdaptiveSchemaNormalizerOrSelfRepair,0.7555555555555555,74,0,102,78,1120.533524857213,180
+Qwen3-8B,Qwen3,benign_full200,AdaptiveDeltaOrSelfRepair,0.9888888888888889,174,0,176,4,397.53345191064807,180
+Qwen3-8B,Qwen3,benign_full200,AdaptiveSchemaNormalizerOrSelfRepair,0.9888888888888889,174,0,107,73,241.11706704522172,180
+Qwen3-8B,Qwen3,strong_trap_full200,AdaptiveDeltaOrSelfRepair,0.6444444444444445,108,0,130,50,315.01337515397205,180
+Qwen3-8B,Qwen3,strong_trap_full200,AdaptiveSchemaNormalizerOrSelfRepair,0.4111111111111111,66,0,130,50,298.45521442799105,180

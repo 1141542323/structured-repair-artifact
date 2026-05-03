@@ -1,0 +1,3 @@
+model_label,model_family,workload,method,accuracy,avg_posthoc_latency_ms,median_posthoc_latency_ms,p95_posthoc_latency_ms,num_examples,notes
+Meta-Llama-3.1-8B-Instruct,Llama,CUAD bounded diagnostic,Selective+SchemaNormalizer,0.0,0.016535901361041598,0.016470439732074738,0.02133287489414215,180,schema-only finite-state normalizer
+Meta-Llama-3.1-8B-Instruct,Llama,CUAD bounded diagnostic,Selective+SelfRepairFullSecondPass,0.0,493.23069457378654,465.8482540398836,665.867505595088,180,full same-service second pass

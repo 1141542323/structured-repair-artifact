@@ -1,0 +1,7 @@
+model_label,model_family,workload,method,accuracy,repaired,broken,fallback,avg_posthoc_latency_ms,num_examples
+Meta-Llama-3.1-8B-Instruct,Llama,benign_full200,Selective+SchemaNormalizer,0.9944444444444445,159,0,1,0.021007822619544134,180
+Meta-Llama-3.1-8B-Instruct,Llama,strong_trap_full200,Selective+SchemaNormalizer,0.2722222222222222,7,0,2,0.02341826135913531,180
+Qwen3-32B,Qwen3,benign_full200,Selective+SchemaNormalizer,0.9944444444444445,1,0,1,0.018335268315341737,180
+Qwen3-32B,Qwen3,strong_trap_full200,Selective+SchemaNormalizer,0.34444444444444444,0,0,102,0.02467546405063735,180
+Qwen3-8B,Qwen3,benign_full200,Selective+SchemaNormalizer,0.40555555555555556,69,0,107,0.048626607490910426,180
+Qwen3-8B,Qwen3,strong_trap_full200,Selective+SchemaNormalizer,0.044444444444444446,0,0,130,0.016981208076079685,180

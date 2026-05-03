@@ -1,0 +1,11 @@
+model_label,model_family,workload,method,accuracy,repaired,broken,ttft_ms,num_compared_pairs,records_total_rows,notes
+Qwen3-14B,Qwen3,strong_trap_full200,Baseline,0.5944444444444444,0,0,262.5544214621186,180,380,deterministic decode; repeated runtime measurement only
+Qwen3-14B,Qwen3,strong_trap_full200,Selective,0.3,0,0,84.03326802783542,180,380,deterministic decode; repeated runtime measurement only
+Qwen3-14B,Qwen3,strong_trap_full200,Selective+Simple,0.95,117,0,84.03326802783542,180,380,cached complete offline post-hoc replay on corresponding run records; checkpoint=structured_delta_checkpoint.pt
+Qwen3-14B,Qwen3,strong_trap_full200,Selective+Delta,1.0,126,0,84.03326802783542,180,380,cached complete offline post-hoc replay on corresponding run records; checkpoint=structured_delta_checkpoint.pt
+Qwen3-14B,Qwen3,strong_trap_full200,Selective+SelfRepair,0.5777777777777777,81,31,84.03326802783542,180,380,cached complete same-service second-pass self-repair replay
+Qwen3-14B,Qwen3,benign_full200,Baseline,1.0,0,0,290.8025677419371,180,380,deterministic decode; repeated runtime measurement only
+Qwen3-14B,Qwen3,benign_full200,Selective,0.8666666666666667,0,0,91.52876332195268,180,380,deterministic decode; repeated runtime measurement only
+Qwen3-14B,Qwen3,benign_full200,Selective+Simple,0.8666666666666667,0,0,91.52876332195268,180,380,cached complete offline post-hoc replay on corresponding run records; checkpoint=structured_delta_checkpoint.pt
+Qwen3-14B,Qwen3,benign_full200,Selective+Delta,0.8666666666666667,0,0,91.52876332195268,180,380,cached complete offline post-hoc replay on corresponding run records; checkpoint=structured_delta_checkpoint.pt
+Qwen3-14B,Qwen3,benign_full200,Selective+SelfRepair,0.13333333333333333,24,156,91.52876332195268,180,380,same-service second-pass self-repair; deterministic decode at temperature=0.0

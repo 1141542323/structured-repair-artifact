@@ -1,0 +1,2 @@
+model_label,model_family,workload,selective_accuracy,labelled_parseable_rate,schema_compliance_rate,avg_labelled_field_coverage,normalizer_parseable_rate,avg_normalizer_field_coverage,normalizer_correct_rate,num_examples
+Qwen3-14B,Qwen3,benign_full200,0.8666666666666667,0.8722222222222222,0.8722222222222222,0.8722222222222222,0.8722222222222222,0.8722222222222222,0.8666666666666667,180

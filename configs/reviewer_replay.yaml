@@ -1,0 +1,12 @@
+project_root: /path/to/project
+artifact_root: /path/to/artifact
+model_root: /path/to/model
+
+offline_replay:
+  uses_locked_records: true
+  calls_model_services: false
+
+online_serving_optional:
+  base_url: http://127.0.0.1:8001/v1
+  model_name: Qwen3-32B
+  model_path: /path/to/model/Qwen3-32B

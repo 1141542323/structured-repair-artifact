@@ -1,0 +1,2 @@
+model_label,model_family,workload,method,accuracy,repaired,broken,fallback,avg_posthoc_latency_ms,num_examples
+Qwen3-8B,Qwen3,CUAD bounded diagnostic,Selective+SchemaNormalizer,0.011111111111111112,0,0,151,0.015591705838839212,180

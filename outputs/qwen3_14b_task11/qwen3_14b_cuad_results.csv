@@ -1,0 +1,7 @@
+task,method,accuracy,repaired,broken,fallback,ttft_ms,total_latency_ms,posthoc_latency_ms,num_examples,notes
+CUAD public segment retrieval,Baseline,0.15,0,0,0,519.3642852724427,897.5172394265732,0.0,180,existing paired online run
+CUAD public segment retrieval,Baseline+Delta,0.45,54,0,0,519.3642852724427,1199.0863108076155,301.5690713810424,180,offline replay from Baseline; checkpoint=structured_delta_checkpoint.pt
+CUAD public segment retrieval,Selective,0.011111111111111112,0,0,0,60.70319549697969,500.0386282284227,0.0,180,existing paired online run
+CUAD public segment retrieval,Selective+Simple,0.8666666666666667,154,0,2,60.70319549697969,612.3838512019979,112.34522297357519,180,offline replay from Selective; checkpoint=structured_delta_checkpoint.pt
+CUAD public segment retrieval,Selective+Delta,0.9111111111111111,162,0,0,60.70319549697969,779.7716602683067,279.73303203988405,180,offline replay from Selective; checkpoint=structured_delta_checkpoint.pt
+CUAD public segment retrieval,Selective+SelfRepair,0.12222222222222222,22,2,0,60.70319549697969,1498.493389174756,998.4547609463334,180,online second-pass self-repair over Selective outputs

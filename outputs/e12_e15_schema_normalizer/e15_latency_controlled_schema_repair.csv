@@ -1,0 +1,13 @@
+model_label,model_family,workload,method,accuracy,avg_posthoc_latency_ms,median_posthoc_latency_ms,p95_posthoc_latency_ms,num_examples,notes
+Meta-Llama-3.1-8B-Instruct,Llama,benign_full200,Selective+SchemaNormalizer,0.9944444444444445,0.021007822619544134,0.021331943571567535,0.021750107407569885,180,schema-only finite-state normalizer
+Meta-Llama-3.1-8B-Instruct,Llama,benign_full200,Selective+SelfRepairFullSecondPass,1.0,806.1478832633131,813.4508775547147,828.4556623548269,180,full same-service second pass
+Meta-Llama-3.1-8B-Instruct,Llama,strong_trap_full200,Selective+SchemaNormalizer,0.2722222222222222,0.02341826135913531,0.021744519472122192,0.04127994179725647,180,schema-only finite-state normalizer
+Meta-Llama-3.1-8B-Instruct,Llama,strong_trap_full200,Selective+SelfRepairFullSecondPass,0.4888888888888889,584.7843589571615,455.27621172368526,852.4903934448957,180,full same-service second pass
+Qwen3-32B,Qwen3,benign_full200,Selective+SchemaNormalizer,0.9944444444444445,0.018335268315341737,0.018016435205936432,0.018555670976638794,180,schema-only finite-state normalizer
+Qwen3-32B,Qwen3,benign_full200,Selective+SelfRepairFullSecondPass,0.9444444444444444,2025.4214473896557,1597.7445915341377,3179.3781723827124,180,full same-service second pass
+Qwen3-32B,Qwen3,strong_trap_full200,Selective+SchemaNormalizer,0.34444444444444444,0.02467546405063735,0.018646009266376495,0.07217936217784882,180,schema-only finite-state normalizer
+Qwen3-32B,Qwen3,strong_trap_full200,Selective+SelfRepairFullSecondPass,0.7222222222222222,2055.504063796252,1636.3113392144442,3254.0501412004232,180,full same-service second pass
+Qwen3-8B,Qwen3,benign_full200,Selective+SchemaNormalizer,0.40555555555555556,0.048626607490910426,0.05224347114562988,0.0611376017332077,180,schema-only finite-state normalizer
+Qwen3-8B,Qwen3,benign_full200,Selective+SelfRepairFullSecondPass,0.9777777777777777,404.74817164035306,403.2895481213927,415.13496451079845,180,full same-service second pass
+Qwen3-8B,Qwen3,strong_trap_full200,Selective+SchemaNormalizer,0.044444444444444446,0.016981208076079685,0.01655425876379013,0.018171966075897217,180,schema-only finite-state normalizer
+Qwen3-8B,Qwen3,strong_trap_full200,Selective+SelfRepairFullSecondPass,0.5944444444444444,414.44853708768886,413.04169967770576,425.97190104424953,180,full same-service second pass

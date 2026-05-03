@@ -1,0 +1,3 @@
+model_label,model_family,workload,method,accuracy,repaired,broken,fallback_to_selfrepair,local_or_normalizer_branch,avg_posthoc_latency_ms,num_examples
+Qwen3-8B,Qwen3,CUAD bounded diagnostic,AdaptiveDeltaOrSelfRepair,0.09444444444444444,15,0,151,29,439.20890684756966,180
+Qwen3-8B,Qwen3,CUAD bounded diagnostic,AdaptiveSchemaNormalizerOrSelfRepair,0.05,7,0,151,29,391.75527713571984,180

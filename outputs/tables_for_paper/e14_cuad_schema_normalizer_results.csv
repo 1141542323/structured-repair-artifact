@@ -1,0 +1,2 @@
+model_label,model_family,workload,method,accuracy,repaired,broken,fallback,avg_posthoc_latency_ms,num_examples
+Meta-Llama-3.1-8B-Instruct,Llama,CUAD bounded diagnostic,Selective+SchemaNormalizer,0.0,0,0,73,0.016535901361041598,180

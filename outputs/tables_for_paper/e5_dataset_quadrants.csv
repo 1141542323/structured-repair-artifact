@@ -1,0 +1,13 @@
+model_label,model_family,workload,num_examples,baseline_accuracy,selective_accuracy,baseline_correct_selective_wrong,baseline_wrong_selective_wrong,baseline_wrong_selective_correct,both_correct
+Meta-Llama-3.1-8B-Instruct,Llama,strong_trap_full200,180,0.5666666666666667,0.23333333333333334,60,78,0,42
+Meta-Llama-3.1-8B-Instruct,Llama,benign_full200,180,1.0,0.1111111111111111,160,0,0,20
+Meta-Llama-3.1-8B-Instruct,Llama,CUAD public segment retrieval,180,0.005555555555555556,0.0,1,179,0,0
+Qwen3-14B,Qwen3,strong_trap_full200,180,0.5944444444444444,0.3,63,63,10,44
+Qwen3-14B,Qwen3,benign_full200,180,1.0,0.8666666666666667,24,0,0,156
+Qwen3-14B,Qwen3,CUAD public segment retrieval,180,0.15,0.011111111111111112,25,153,0,2
+Qwen3-32B,Qwen3,strong_trap_full200,180,0.7666666666666667,0.34444444444444444,76,42,0,62
+Qwen3-32B,Qwen3,benign_full200,180,1.0,0.9888888888888889,2,0,0,178
+Qwen3-32B,Qwen3,CUAD public segment retrieval,180,0.2722222222222222,0.011111111111111112,47,131,0,2
+Qwen3-8B,Qwen3,strong_trap_full200,180,0.044444444444444446,0.044444444444444446,0,172,0,8
+Qwen3-8B,Qwen3,benign_full200,180,1.0,0.022222222222222223,176,0,0,4
+Qwen3-8B,Qwen3,CUAD public segment retrieval,180,0.18888888888888888,0.011111111111111112,33,145,1,1

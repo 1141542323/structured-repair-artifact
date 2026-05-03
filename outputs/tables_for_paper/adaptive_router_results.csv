@@ -1,0 +1,3 @@
+model_label,model_family,workload,method,accuracy,repaired,broken,fallback_to_selfrepair,local_or_normalizer_branch,avg_posthoc_latency_ms,num_examples
+Qwen3-14B,Qwen3,benign_full200,AdaptiveDeltaOrSelfRepair,0.9944444444444445,23,0,23,157,332.6238877450426,180
+Qwen3-14B,Qwen3,benign_full200,AdaptiveSchemaNormalizerOrSelfRepair,0.9944444444444445,23,0,23,157,111.54497110595305,180

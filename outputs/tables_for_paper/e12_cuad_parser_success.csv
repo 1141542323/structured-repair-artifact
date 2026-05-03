@@ -1,0 +1,2 @@
+model_label,model_family,workload,selective_accuracy,labelled_parseable_rate,schema_compliance_rate,avg_labelled_field_coverage,normalizer_parseable_rate,avg_normalizer_field_coverage,normalizer_correct_rate,num_examples
+Meta-Llama-3.1-8B-Instruct,Llama,CUAD bounded diagnostic,0.0,0.5944444444444444,0.5388888888888889,0.6416666666666667,0.5944444444444444,0.5944444444444444,0.0,180
